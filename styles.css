@@ -1,0 +1,39 @@
+html { overscroll-behavior: none; }
+body { margin: 0; }
+.lp { --ink: #1c1c1a; --husk: #dde8c9; --bean: #8c2332; --shell: #f3ddd8; font-family: "Gabarito", "Trebuchet MS", sans-serif; font-size: 18px; line-height: 1.5; color: var(--ink); background: #fff; }
+.lp *, .lp *::before { box-sizing: border-box; }
+.lp .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+.lp a { color: inherit; }
+.lp h1, .lp h2, .lp p, .lp blockquote { margin: 0; text-wrap: pretty; }
+.lp .top { background: var(--husk); }
+.lp header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 32px; padding-top: 16px; padding-bottom: 16px; }
+.lp .logo { font-size: 24px; font-weight: 800; text-decoration: none; }
+.lp nav { display: flex; flex-wrap: wrap; gap: 0 24px; }
+.lp nav a { padding: 8px 0; text-decoration: none; }
+.lp nav a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.lp .hero { display: flex; flex-wrap: wrap; align-items: center; gap: 32px 48px; padding-top: 40px; padding-bottom: 72px; }
+.lp .hero-text { flex: 1 1 320px; display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
+.lp h1 { font-size: 48px; font-weight: 900; line-height: 1.08; text-wrap: balance; }
+.lp .hero-art { flex: 1 1 420px; min-width: 0; }
+.lp .hero-art svg { display: block; width: 100%; height: auto; }
+.lp .button { display: inline-block; padding: 12px 24px; border-radius: 8px; background: var(--bean); color: #fff; font-weight: 700; text-decoration: none; white-space: nowrap; }
+.lp .button:hover { background: #741a28; }
+.lp .steps { padding-top: 64px; padding-bottom: 64px; }
+.lp h2 { font-size: 36px; font-weight: 900; line-height: 1.15; text-wrap: balance; }
+.lp .steps h2 { text-align: center; }
+.lp .step-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 32px; margin: 32px 0 0; padding: 0; list-style: none; }
+.lp .step-list li { flex: 1 1 200px; max-width: 260px; display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center; }
+.lp .step-list svg { width: 160px; height: 130px; margin-bottom: 8px; }
+.lp .step-list strong { font-size: 22px; font-weight: 800; }
+.lp .quote { background: var(--shell); padding: 64px 0; }
+.lp figure { max-width: 520px; margin: 0 auto; padding: 0 24px; }
+.lp blockquote { font-size: 36px; font-style: italic; font-weight: 400; line-height: 1.3; }
+.lp figcaption { margin-top: 12px; text-align: right; font-weight: 700; }
+.lp .action { padding-top: 64px; padding-bottom: 64px; }
+.lp .banner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px; padding: 40px 56px; border-radius: 12px; background: var(--bean); color: #fff; }
+.lp .banner h2 { font-size: 28px; }
+.lp .banner .button { background: #fff; color: var(--bean); }
+.lp .banner .button:hover { background: var(--shell); }
+.lp footer { padding: 24px; background: var(--husk); text-align: center; }
+.lp a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+@media (max-width: 480px) { .lp h1 { font-size: 40px; } .lp blockquote, .lp h2 { font-size: 30px; } .lp .banner { padding: 32px 24px; } .lp .steps, .lp .action { padding-top: 44px; padding-bottom: 44px; } .lp .quote { padding: 44px 0; } .lp .hero { padding-top: 24px; padding-bottom: 44px; } }

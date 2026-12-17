@@ -37,3 +37,9 @@ body { margin: 0; }
 .lp footer { padding: 24px; background: var(--husk); text-align: center; }
 .lp a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
 @media (max-width: 480px) { .lp h1 { font-size: 40px; } .lp blockquote, .lp h2 { font-size: 30px; } .lp .banner { padding: 32px 24px; } .lp .steps, .lp .action { padding-top: 44px; padding-bottom: 44px; } .lp .quote { padding: 44px 0; } .lp figcaption { text-align: left; } .lp .hero { padding-top: 24px; padding-bottom: 44px; } }
+
+/* Skip link: out of sight until the Tab key reaches it, then over the top left corner. */
+.lp a.skip { position: absolute; z-index: 100; top: 8px; left: 8px; padding: 12px 18px; background: var(--ink); color: #fff; font-size: 18px; font-weight: 700; line-height: 1.2; text-decoration: none; }
+.lp a.skip:focus { outline: 3px solid #fff; outline-offset: -6px; }
+.lp a.skip:not(:focus) { width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+main:focus { outline: none; }
